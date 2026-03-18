@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 body {
+  background-color: #ffff;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   min-height: 100vh;
 }
@@ -11,7 +12,7 @@ body {
   max-width: 600px;
   margin: 40px auto;
   padding: 30px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #fff;
   border-radius: 15px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
   color: white;
@@ -111,7 +112,8 @@ article {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
 }
-.container button {
+.btn {
+  width: 100%;
   background-color: #007bff;
   color: white;
   border: none;
@@ -120,6 +122,128 @@ article {
   cursor: pointer;
   transition: background-color 0.3s;
 }
-.container button:hover {
+.btn:hover {
   background-color: #0069d9;
+}
+.container input {
+  border: 1px solid black;
+  outline: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.text button {
+  border: none;
+  outline: none;
+}
+/* dark mode */
+#darkMode {
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.dark #darkMode {
+  background: #eee;
+  color: #121212;
+}
+
+.dark #darkMode:hover {
+  background: #fff;
+}
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .header {
+  background: #1f1f1f;
+}
+
+.dark .card {
+  background: #1f1f1f;
+  color: white;
+}
+
+.dark .input {
+  background: #333;
+  color: white;
+  border: none;
+}
+
+.dark .btn {
+  background: #333;
+  color: white;
+}
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .user-card {
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .user-card img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .user-card h2 {
+    font-size: 1.2rem;
+  }
+
+  .user-card p {
+    font-size: 1rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  article {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .user-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .user-card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .user-card h2 {
+    font-size: 1.1rem;
+  }
+
+  .user-card p {
+    font-size: 0.9rem;
+  }
+  .user-card button {
+    width: 100%;
+  }
+  .container button {
+    width: 100%;
+    margin-top: 10px;
+  }
 }
